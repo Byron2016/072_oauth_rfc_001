@@ -1,5 +1,5 @@
 # Forzar que Git detecte automáticamente los archivos de texto y los normalice
-* text=auto
+* text=auto eol=lf
 
 # Declarar explícitamente que los archivos de código usen siempre LF al ser guardados en el repo
 *.js text eol=lf
